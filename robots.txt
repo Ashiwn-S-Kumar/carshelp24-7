@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashiwn-s-kumar.github.io/carshelp24-7/sitemap.xml
