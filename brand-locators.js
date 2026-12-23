@@ -1,0 +1,21 @@
+const brandLocators = {
+  "Tata": "https://dealer-locator.cars.tatamotors.com/location/karnataka",
+  "Maruti Suzuki": "https://www.marutisuzuki.com/arena/service",
+  "Hyundai": "https://www.hyundai.com/in/en/click-to-buy/find-a-dealer-and-website",
+  "Honda": "https://dealer.hondacarindia.com/location/karnataka",
+  "Toyota": "https://www.toyotabharat.com/q-service/index.html",
+  "Mahindra": "https://auto.mahindra.com/m4u-service-landing.html",
+  "Kia": "https://www.kia.com/in/",
+  "Volkswagen": "https://www.volkswagen.co.in/app/site/find-a-dealer/",
+  "Skoda": "https://dealers.skoda-auto.co.in/location/karnataka",
+  "MG": "https://www.mgmotor.co.in/dealer-service-locator",
+  "Renault": "https://www.renault.co.in/find-a-dealer.html",
+  "Nissan": "https://dealers.nissan.in/",
+  "Ford": "https://www.india.ford.com/locate-dealer/",
+  "BMW": "https://www.bmw.in/en/services-and-workshop.html",
+  "Mercedes-Benz": "https://www.mercedes-benz.co.in/passengercars/services/support-contact.html",
+  "Audi": "https://www.audi.in/en/customer-area/audi-accident-management/",
+  "Jeep": "https://www.jeep-india.com/find-dealer.html",
+  "Citroën": "https://www.citroen.in/tools/find-a-workshop.html",
+  "BYD": "https://bydautoindia.com/"
+};

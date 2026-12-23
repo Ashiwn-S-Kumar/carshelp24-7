@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>carshelp24/7 — Service directory</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<aside class="sidebar"><div class="brand"><span class="brandmark">C</span><span>carshelp24/7<small>VEHICLE DIRECTORY</small></span></div>
+<div class="navlabel">WORKSPACE</div><nav id="nav"></nav>
+<div class="sidebottom"><div class="sideicon" data-icon="headset"></div><strong>On the road?</strong><p>Find nearby towing and roadside assistance.</p><button id="towShortcut">Find towing <span>↗</span></button></div></aside>
+<main><header><div class="crumb">Directory <span>/</span> <b>Service finder</b></div><div class="headerbadge"><i></i> Directory workspace</div></header>
+<section class="content"><div class="hero"><div class="herotext"><div class="eyebrow"><span class="dot"></span> AUTOMOTIVE NETWORK</div><h1>Find a service center<br>near you.</h1><p>Enter a place to find company service centers and rated private garages across Karnataka.</p></div><div class="mapart" aria-hidden="true"><svg viewBox="0 0 440 240" preserveAspectRatio="xMidYMid slice"><defs><pattern id="blocks" width="57" height="47" patternUnits="userSpaceOnUse" patternTransform="rotate(-19)"><rect width="57" height="47" fill="#e5ebda"/><path d="M0 0H57V47H0Z" fill="none" stroke="#f8f9ef" stroke-width="7"/><path d="M9 10H25V22H9ZM32 10H48V35H32ZM9 29H24V39H9Z" fill="#d5dfc9"/></pattern></defs><rect width="440" height="240" fill="url(#blocks)"/><path d="M-20 192 Q90 160 165 112 T460 49 M95 -20 Q125 65 235 125 T340 260" fill="none" stroke="#c5d1b4" stroke-width="17"/><path d="M-20 192 Q90 160 165 112 T460 49 M95 -20 Q125 65 235 125 T340 260" fill="none" stroke="#fffdf0" stroke-width="10"/><g fill="#78896b"><circle cx="65" cy="72" r="5"/><circle cx="360" cy="175" r="5"/><circle cx="280" cy="47" r="4"/></g></svg><div class="pin"><span>●</span></div><div class="maptag">● &nbsp; Service network</div></div></div>
+<div class="tabs maincategories" id="tabs"></div><div class="highwayhelp"><div><strong>Stranded on a National Highway?</strong><p>NHAI highway assistance · crane and emergency support on covered stretches</p></div><a href="tel:1033">Call 1033</a><a class="helpsource" href="https://ihmcl.co.in/24x7-national-highways-helpline-1033/" target="_blank" rel="noopener">Details ↗</a></div><section class="finder">
+<div class="finderintro"><strong>Find service centers</strong><p>Enter a place and car company, or use your current location.</p></div>
+<form id="manualLocationForm">
+<label>1. Place<input id="manualTown" placeholder="e.g. Mangaluru, Udupi, Madikeri" autocomplete="address-level2" required></label>
+<label>2. Car company<input id="brandText" list="companyNames" placeholder="e.g. Toyota, Hyundai" autocomplete="off"><datalist id="companyNames"></datalist></label>
+<label>3. Service type<select id="finderType"><option value="authorized">Company service centers</option><option value="garage">Private garages</option><option value="all">All providers</option></select></label>
+<label id="placeChoiceLabel" hidden>Choose matching place<select id="placeChoice"></select></label>
+<button class="primary" type="submit">Find centers</button>
+<p>Place matching uses postal-area estimates. Unrecognized names are looked up using OpenStreetMap.</p>
+</form>
+<div class="locationhelp"><button id="useLocation" type="button">◎ Use current location</button><button id="clearLocation" type="button" hidden>Clear location</button><p id="locationStatus" role="status" aria-live="polite">Enter a place to search manually.</p></div>
+</section>
+<select id="district" hidden></select>
+<div class="searchpanel legacyfilters" hidden><div class="field localfield"><select id="locality"></select></div><div class="field brandfield"><select id="brand"></select></div><div class="field"><input id="search"></div><div class="field location"><select id="city"></select></div><button id="searchBtn">Search</button></div><div class="sectionhead"><div><div class="eyebrow muted">SERVICE DIRECTORY</div><h2 id="heading">Service centers</h2></div><span id="count" class="count"></span></div>
+<div id="brandHelp"></div><div id="ratingFilter" hidden><label><input type="checkbox" id="ratedOnly" checked> Show garages rated 4.3 or higher</label><small> Ratings come from public directories and may change.</small></div><div id="nearbyNotice" class="nearbyNotice" hidden></div><div id="cards" class="cards"></div><div id="empty" hidden>No matching providers. Try another search or location.</div>
+<div class="livebar"><span>Find current local listings on Google Maps.</span><button id="liveSearch">Search Maps ↗</button></div><footer>Publicly listed business contacts. Details may change. Confirm by phone before visiting. Added providers are stored in this browser.</footer></section></main>
+<dialog id="detail"><div id="detailbody"></div><button id="close" aria-label="Close">×</button></dialog>
+<script src="private-garages.js"></script><script src="brand-locators.js"></script><script src="places.js"></script><script src="assistance.js"></script><script src="directory.js"></script><script src="app.js"></script></body></html>
+
